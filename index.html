@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NOVA</title>
-<meta name="description" content="NOVA: apps pequeñas y gratuitas para Windows y Android que trabajan juntas.">
+<title>NOVA Utility Suite</title>
+<meta name="description" content="NOVA Utility Suite: utilidades para Windows y Android concebidas como un solo sistema.">
 <link rel="icon" href="img/nova.png">
 <style>
   :root {
@@ -27,7 +27,7 @@
   .brand span { font-weight: 700; font-size: 20px; letter-spacing: .02em; }
   h1 {
     font: 600 clamp(30px, 5vw, 46px)/1.12 "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
-    margin: 32px 0 14px; max-width: 18ch; letter-spacing: -.01em;
+    margin: 32px 0 14px; max-width: 22ch; letter-spacing: -.015em; font-weight: 500;
   }
   .lead { color: var(--muted); font-size: 17px; max-width: 58ch; margin: 0; }
   .facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; padding: 0; list-style: none; }
@@ -36,7 +36,7 @@
     padding: 6px 12px; font-size: 13px; color: var(--muted);
   }
   .facts li b { color: var(--text); font-weight: 600; }
-  h2 { font-size: 13px; font-weight: 600; letter-spacing: .08em; color: var(--muted); margin: 48px 0 14px; }
+  h2 { font-size: 13px; font-weight: 600; letter-spacing: .04em; color: var(--muted); margin: 48px 0 14px; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
   .app {
     background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-lg);
@@ -63,43 +63,40 @@
 <div class="wrap">
   <header>
     <div class="brand"><img src="img/nova.png" alt=""><span>NOVA</span></div>
-    <h1>Apps pequeñas que hacen una cosa bien.</h1>
-    <p class="lead">NOVA es una familia de utilidades para Windows y Android con el mismo diseño, que se instalan, se actualizan y se abren desde un solo lugar.</p>
-    <ul class="facts">
-      <li><b>Gratis</b>, sin suscripciones</li>
-      <li>Tus datos <b>se quedan en tu equipo</b></li>
-      <li>Sin cuentas ni anuncios</li>
-    </ul>
+    <h1>Utilidades para Windows y Android, concebidas como un solo sistema.</h1>
+    <p class="lead">NOVA reúne aplicaciones de propósito preciso para contraseñas, cámaras, audio y red. Todas comparten un mismo lenguaje visual y se instalan, actualizan y abren desde un único gestor.</p>
   </header>
 
   <main>
-    <h2>EN PRODUCCIÓN</h2>
+    <h2>Disponibles</h2>
     <div class="grid">
-      <article class="app" style="--a:#F2F2F2"><img src="img/keybit.png" alt=""><h3>Keybit <span class="chip prod">Lista</span></h3><span class="where">Windows · Android</span>
-        <p>Tus contraseñas, guardadas y cifradas en tu equipo. Se sincroniza con tu celular.</p></article>
-      <article class="app" style="--a:#075FE5"><img src="img/kameo.png" alt=""><h3>Kameo <span class="chip prod">Lista</span></h3><span class="where">Windows · Android</span>
-        <p>Tu celular como cámara web (y micrófono) por USB.</p></article>
-      <article class="app" style="--a:#01BC68"><img src="img/sonora.png" alt=""><h3>Sonora <span class="chip prod">Lista</span></h3><span class="where">Windows</span>
-        <p>El sonido de tu PC: salidas, micrófonos, volumen por app y rueda en la barra de tareas.</p></article>
-      <article class="app" style="--a:#E0A82E"><img src="img/warden.png" alt=""><h3>Warden <span class="chip prod">Lista</span></h3><span class="where">Windows · Android</span>
-        <p>Las cámaras de tu casa en una sola ventana.</p></article>
-      <article class="app" style="--a:#46BF8D"><img src="img/piggy.png" alt=""><h3>Piggy <span class="chip prod">Lista</span></h3><span class="where">Android</span>
-        <p>Gastos del día y tarjetas de crédito: ciclos y avisos de pago.</p></article>
+      <article class="app" style="--a:#7C5CFF"><img src="img/nova.png" alt=""><h3>NOVA</h3><span class="where">Windows</span>
+        <p>El gestor de la suite. Instala cada aplicación, la mantiene al día y la abre.</p></article>
+      <article class="app" style="--a:#F2F2F2"><img src="img/keybit.png" alt=""><h3>Keybit</h3><span class="where">Windows · Android</span>
+        <p>Gestor de contraseñas cifrado en el propio equipo, con sincronización directa entre PC y celular y autocompletado en Android.</p></article>
+      <article class="app" style="--a:#075FE5"><img src="img/kameo.png" alt=""><h3>Kameo</h3><span class="where">Windows · Android</span>
+        <p>El celular como cámara web y micrófono del PC, conectado por USB.</p></article>
+      <article class="app" style="--a:#01BC68"><img src="img/sonora.png" alt=""><h3>Sonora</h3><span class="where">Windows</span>
+        <p>Control del audio de Windows: dispositivos de entrada y salida, volumen por aplicación y nivel visible en la barra de tareas.</p></article>
+      <article class="app" style="--a:#E0A82E"><img src="img/warden.png" alt=""><h3>Warden</h3><span class="where">Windows · Android</span>
+        <p>Cámaras de seguridad de distintos fabricantes, reunidas en una sola pantalla.</p></article>
+      <article class="app" style="--a:#46BF8D"><img src="img/piggy.png" alt=""><h3>Piggy</h3><span class="where">Android</span>
+        <p>Registro de gastos y seguimiento de tarjetas de crédito: ciclos de facturación y fechas de pago.</p></article>
     </div>
 
-    <h2>EN DESARROLLO</h2>
+    <h2>En desarrollo</h2>
     <div class="grid">
-      <article class="app" style="--a:#E8833A"><img src="img/sentinel.png" alt=""><h3>Sentinel <span class="chip dev">Pronto</span></h3><span class="where">Android</span>
-        <p>Un celular escucha su entorno y otro lo oye en vivo, aunque esté lejos.</p></article>
-      <article class="app" style="--a:#14B8A6"><img src="img/netcom.png" alt=""><h3>Netcom <span class="chip dev">Pronto</span></h3><span class="where">Windows</span>
-        <p>La red de tu casa: quién está conectado, cuánto consume y acciones del router.</p></article>
+      <article class="app" style="--a:#E8833A"><img src="img/sentinel.png" alt=""><h3>Sentinel</h3><span class="where">Android</span>
+        <p>Audio en vivo entre dos celulares, a cualquier distancia.</p></article>
+      <article class="app" style="--a:#14B8A6"><img src="img/netcom.png" alt=""><h3>Netcom</h3><span class="where">Windows</span>
+        <p>La red de casa a la vista: dispositivos conectados, consumo por equipo y control del router.</p></article>
     </div>
 
-    <h2>CÓMO ESTÁN HECHAS</h2>
+    <h2>Principios</h2>
     <div class="rules">
-      <div class="rule"><b>Una sola familia</b><span>Mismos colores, botones y movimiento en todas las apps.</span></div>
-      <div class="rule"><b>Privadas</b><span>Nada sale del equipo salvo lo que cada app necesita, y cada una lo declara.</span></div>
-      <div class="rule"><b>Simples</b><span>Lo más simple que funcione. Sin servidores propios.</span></div>
+      <div class="rule"><b>Local</b><span>Los datos permanecen en el equipo. Cada aplicación declara con qué servicio se comunica y con qué fin.</span></div>
+      <div class="rule"><b>Coherente</b><span>Tipografía, color, medidas y movimiento compartidos por todas las aplicaciones.</span></div>
+      <div class="rule"><b>Sin cuentas</b><span>Sin registro, sin publicidad y sin suscripciones.</span></div>
     </div>
   </main>
 
