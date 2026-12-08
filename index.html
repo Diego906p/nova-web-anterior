@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVA</title>
+<meta name="description" content="NOVA: apps pequeñas y gratuitas para Windows y Android que trabajan juntas.">
+<link rel="icon" href="img/nova.png">
+<style>
+  :root {
+    --bg: #161616; --surface: #1F1F1F; --surface-high: #262626; --border: #2E2E2E;
+    --text: #ECECEC; --muted: #8A8F98; --dim: #5F646C;
+    --accent: #7C5CFF; --success: #01BC68; --warning: #E0A82E;
+    --r-md: 10px; --r-lg: 14px;
+  }
+  * { box-sizing: border-box; }
+  html { color-scheme: dark; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.55 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 72px 0 40px; }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .brand img { width: 48px; height: 48px; border-radius: 22%; }
+  .brand span { font-weight: 700; font-size: 20px; letter-spacing: .02em; }
+  h1 {
+    font: 600 clamp(30px, 5vw, 46px)/1.12 "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+    margin: 32px 0 14px; max-width: 18ch; letter-spacing: -.01em;
+  }
+  .lead { color: var(--muted); font-size: 17px; max-width: 58ch; margin: 0; }
+  .facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; padding: 0; list-style: none; }
+  .facts li {
+    border: 1px solid var(--border); background: var(--surface); border-radius: 999px;
+    padding: 6px 12px; font-size: 13px; color: var(--muted);
+  }
+  .facts li b { color: var(--text); font-weight: 600; }
+  h2 { font-size: 13px; font-weight: 600; letter-spacing: .08em; color: var(--muted); margin: 48px 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+  .app {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-lg);
+    padding: 18px; display: grid; grid-template-columns: 48px 1fr; gap: 4px 14px; align-content: start;
+    transition: transform 200ms cubic-bezier(.33,1,.68,1), border-color 200ms cubic-bezier(.33,1,.68,1);
+  }
+  .app:hover { transform: translateY(-2px); border-color: var(--a, var(--border)); }
+  .app img { width: 48px; height: 48px; border-radius: 22%; grid-row: span 2; }
+  .app h3 { margin: 0; font-size: 16px; display: flex; align-items: center; gap: 8px; }
+  .chip { font-size: 11px; font-weight: 600; border-radius: 999px; padding: 2px 8px; }
+  .chip.prod { color: var(--success); background: rgba(1,188,104,.12); }
+  .chip.dev { color: var(--warning); background: rgba(224,168,46,.12); }
+  .app .where { font-size: 12px; color: var(--dim); }
+  .app p { grid-column: 1 / -1; margin: 10px 0 0; color: var(--muted); }
+  .rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+  .rule { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-lg); padding: 18px; }
+  .rule b { display: block; margin-bottom: 4px; }
+  .rule span { color: var(--muted); font-size: 14px; }
+  footer { color: var(--dim); font-size: 13px; padding: 56px 0 40px; }
+  @media (prefers-reduced-motion: reduce) { .app { transition: none; } .app:hover { transform: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><img src="img/nova.png" alt=""><span>NOVA</span></div>
+    <h1>Apps pequeñas que hacen una cosa bien.</h1>
+    <p class="lead">NOVA es una familia de utilidades para Windows y Android con el mismo diseño, que se instalan, se actualizan y se abren desde un solo lugar.</p>
+    <ul class="facts">
+      <li><b>Gratis</b>, sin suscripciones</li>
+      <li>Tus datos <b>se quedan en tu equipo</b></li>
+      <li>Sin cuentas ni anuncios</li>
+    </ul>
+  </header>
+
+  <main>
+    <h2>EN PRODUCCIÓN</h2>
+    <div class="grid">
+      <article class="app" style="--a:#F2F2F2"><img src="img/keybit.png" alt=""><h3>Keybit <span class="chip prod">Lista</span></h3><span class="where">Windows · Android</span>
+        <p>Tus contraseñas, guardadas y cifradas en tu equipo. Se sincroniza con tu celular.</p></article>
+      <article class="app" style="--a:#075FE5"><img src="img/kameo.png" alt=""><h3>Kameo <span class="chip prod">Lista</span></h3><span class="where">Windows · Android</span>
+        <p>Tu celular como cámara web (y micrófono) por USB.</p></article>
+      <article class="app" style="--a:#01BC68"><img src="img/sonora.png" alt=""><h3>Sonora <span class="chip prod">Lista</span></h3><span class="where">Windows</span>
+        <p>El sonido de tu PC: salidas, micrófonos, volumen por app y rueda en la barra de tareas.</p></article>
+      <article class="app" style="--a:#E0A82E"><img src="img/warden.png" alt=""><h3>Warden <span class="chip prod">Lista</span></h3><span class="where">Windows · Android</span>
+        <p>Las cámaras de tu casa en una sola ventana.</p></article>
+      <article class="app" style="--a:#46BF8D"><img src="img/piggy.png" alt=""><h3>Piggy <span class="chip prod">Lista</span></h3><span class="where">Android</span>
+        <p>Gastos del día y tarjetas de crédito: ciclos y avisos de pago.</p></article>
+    </div>
+
+    <h2>EN DESARROLLO</h2>
+    <div class="grid">
+      <article class="app" style="--a:#E8833A"><img src="img/sentinel.png" alt=""><h3>Sentinel <span class="chip dev">Pronto</span></h3><span class="where">Android</span>
+        <p>Un celular escucha su entorno y otro lo oye en vivo, aunque esté lejos.</p></article>
+      <article class="app" style="--a:#14B8A6"><img src="img/netcom.png" alt=""><h3>Netcom <span class="chip dev">Pronto</span></h3><span class="where">Windows</span>
+        <p>La red de tu casa: quién está conectado, cuánto consume y acciones del router.</p></article>
+    </div>
+
+    <h2>CÓMO ESTÁN HECHAS</h2>
+    <div class="rules">
+      <div class="rule"><b>Una sola familia</b><span>Mismos colores, botones y movimiento en todas las apps.</span></div>
+      <div class="rule"><b>Privadas</b><span>Nada sale del equipo salvo lo que cada app necesita, y cada una lo declara.</span></div>
+      <div class="rule"><b>Simples</b><span>Lo más simple que funcione. Sin servidores propios.</span></div>
+    </div>
+  </main>
+
+  <footer>NOVA Utility Suite</footer>
+</div>
+</body>
+</html>
